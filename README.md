@@ -62,7 +62,7 @@ Two Windows realities are handled so the numbers stay honest:
 
 ## Non-goals (for now)
 
-**DupeFinder does not delete files, and that is deliberate.** Keeping the tool strictly read-only means it can be pointed at any drive with zero risk. A safe, opt-in cleanup workflow (mark files in the TUI, export a reviewable script — never all copies of a file, never executed by DupeFinder itself) is a possible future feature; if you want it, please open or upvote a feature request on the issue tracker.
+**DupeFinder does not delete files, and that is deliberate.** Keeping the tool strictly read-only means it can be pointed at any drive with zero risk. A safe, opt-in cleanup workflow (mark files in the TUI, export a reviewable script — never all copies of a file, never executed by DupeFinder itself) is a possible future feature: see [#1](https://github.com/richudell/DupeFinder/issues/1) for the design, and upvote it there if you want it.
 
 In the meantime, `--report json` gives you everything needed to script your own cleanup with the tool of your choice — deletions stay in your hands, by design.
 
